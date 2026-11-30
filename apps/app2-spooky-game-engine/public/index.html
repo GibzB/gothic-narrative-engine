@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Haunted Manor - Gothic Narrative Engine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --gothic-black: #0a0a0a; --gothic-gold: #d4af37; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Crimson Text', serif; background: #090a0f; color: #c0c0c0; min-height: 100vh; }
+    .loader { text-align: center; padding: 10vh 20px; }
+    .book { width: 100px; height: 80px; background: linear-gradient(135deg, #6b21a8, #9333ea); border-radius: 4px; margin: 0 auto 20px; animation: bookPulse 3s ease-in-out infinite; }
+    @keyframes bookPulse { 0%, 100% { transform: rotateY(0deg); } 50% { transform: rotateY(-30deg); } }
+    .loader-title { font-family: 'Cinzel', serif; font-size: 2rem; color: var(--gothic-gold); margin-bottom: 10px; }
+    .text-loader { width: 80px; height: 20px; margin: 0 auto; position: relative; }
+    .loader-text { position: absolute; top: 0; color: #C8B6FF; font-size: 0.7rem; animation: textAnim 3s ease infinite; }
+    @keyframes textAnim { 0% { letter-spacing: 1px; } 40% { letter-spacing: 3px; } 100% { letter-spacing: 1px; } }
+    #app { display: none; }
+  </style>
+</head>
+<body>
+  <div class="loader">
+    <h1 class="loader-title">The Haunted Manor</h1>
+    <div class="book"></div>
+    <div class="text-loader"><span class="loader-text">loading</span></div>
+  </div>
+  <div id="app"></div>
+  <script src="./assets/index-BevumviY.js"></script>
+</body>
+</html>
