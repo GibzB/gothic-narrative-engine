@@ -1,0 +1,25 @@
+[NX Daemon Server] - 2026-11-26T17:50:20.451Z - Started listening on: /private/var/folders/xn/bck0p7hx1fl9dhbs8zc84xnm0000gn/T/5885eaa1ad58a246f879/d.sock
+[NX Daemon Server] - 2026-11-26T17:50:20.460Z - [WATCHER]: Subscribed to changes within: /Users/bizee/Documents/Code_Projects/Kiro-Skill-Forge (native)
+[NX Daemon Server] - 2026-11-26T17:50:20.472Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-11-26T17:50:20.477Z - Established a connection. Number of open connections: 2
+[NX Daemon Server] - 2026-11-26T17:50:20.547Z - Closed a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-11-26T17:50:20.584Z - [REQUEST]: Responding to the client. Shutdown initiated
+[NX Daemon Server] - 2026-11-26T17:50:20.585Z - Done responding to the client Shutdown initiated
+[NX Daemon Server] - 2026-11-26T17:50:20.592Z - Handled FORCE_SHUTDOWN. Handling time: 1. Response time: 8.
+[NX Daemon Server] - 2026-11-26T17:50:20.686Z - [WATCHER]: Stopping the watcher for /Users/bizee/Documents/Code_Projects/Kiro-Skill-Forge (sources)
+[NX Daemon Server] - 2026-11-26T17:50:20.687Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2026-11-26T17:50:20.690Z - [WATCHER]: Stopping the watcher for /Users/bizee/Documents/Code_Projects/Kiro-Skill-Forge (outputs)
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+[NX Daemon Server] - 2026-11-27T13:42:48.062Z - Started listening on: /private/var/folders/xn/bck0p7hx1fl9dhbs8zc84xnm0000gn/T/5885eaa1ad58a246f879/d.sock
+[NX Daemon Server] - 2026-11-27T13:42:48.073Z - [WATCHER]: Subscribed to changes within: /Users/bizee/Documents/Code_Projects/Kiro-Skill-Forge (native)
+[NX Daemon Server] - 2026-11-27T13:42:48.074Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-11-27T13:42:48.074Z - Established a connection. Number of open connections: 2
+[NX Daemon Server] - 2026-11-27T13:42:48.075Z - Closed a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-11-27T13:42:48.076Z - [REQUEST]: Responding to the client. Shutdown initiated
+[NX Daemon Server] - 2026-11-27T13:42:48.077Z - Done responding to the client Shutdown initiated
+[NX Daemon Server] - 2026-11-27T13:42:48.077Z - Handled FORCE_SHUTDOWN. Handling time: 0. Response time: 1.
+[NX Daemon Server] - 2026-11-27T13:42:48.078Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2026-11-27T13:42:48.078Z - [WATCHER]: Stopping the watcher for /Users/bizee/Documents/Code_Projects/Kiro-Skill-Forge (sources)
+[NX Daemon Server] - 2026-11-27T13:42:48.078Z - [WATCHER]: Stopping the watcher for /Users/bizee/Documents/Code_Projects/Kiro-Skill-Forge (outputs)
