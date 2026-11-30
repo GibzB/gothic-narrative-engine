@@ -55,7 +55,7 @@ class FrontmatterResult:
         return params if isinstance(params, dict) else {}
 
 
-FRONTMATTER_PATTERN = re.compile(r"^---\s*\n(.*?)\n---\s*\n?(.*)", re.DOTALL)
+FRONTMATTER_PATTERN = re.compile(r"^\s*---\s*\n(.*?)\n---\s*\n?(.*)", re.DOTALL)
 MAX_BODY_WORDS = 1500
 
 

@@ -8,8 +8,9 @@
     "node": ">=20.0.0"
   },
   "workspaces": [
-    "packages/*",
-    "apps/*"
+    "packages/skillforge-core",
+    "apps/app1-enterprise-compliance",
+    "apps/app2-spooky-game-engine"
   ],
   "scripts": {
     "build": "npm run build --workspaces",
@@ -21,9 +22,11 @@
   },
   "devDependencies": {
     "@types/node": "^22.13.9",
-    "typescript": "^5.6.3",
+    "eslint": "^9.18.0",
+    "fast-check": "^4.11.0",
+    "nx": "^19.8.0",
     "prettier": "^3.4.2",
-    "eslint": "^9.18.0"
+    "typescript": "^5.5.3"
   },
   "keywords": [
     "kiro",

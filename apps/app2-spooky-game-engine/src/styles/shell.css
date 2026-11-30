@@ -1,0 +1,31 @@
+/* Minimal dark-mode shell. The full Gothic theme is task 4.2. */
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0a0a0a;
+  color: #c0c0c0;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.shell {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.shell-title {
+  margin: 0 0 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #d4af37;
+}
+
+.shell-panel {
+  padding: 1.5rem;
+  border: 1px solid #3a3a3a;
+  background: #1a1a1a;
+}

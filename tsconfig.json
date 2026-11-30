@@ -27,6 +27,9 @@
     { "path": "./apps/app1-enterprise-compliance" },
     { "path": "./apps/app2-spooky-game-engine" }
   ],
+  "ts-node": {
+    "esm": true
+  },
   "exclude": [
     "node_modules",
     "dist",

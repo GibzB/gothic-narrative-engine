@@ -1,0 +1,22 @@
+{
+  "name": "app1-enterprise-compliance",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "compliance-audit": "./dist/bin.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/bin.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@kiro/skillforge-core": "file:../skillforge-core"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "~5.5.0",
+    "vitest": "^2.1.0"
+  }
+}

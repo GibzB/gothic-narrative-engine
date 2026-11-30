@@ -67,6 +67,69 @@ kiro-skillforge/
 - **Node.js**: 20.x or higher (specified in `.nvmrc`)
 - **Python**: 3.12 or higher (specified in `.python-version`)
 - **npm**: For workspace management
+- **nvm** (recommended): For Node.js version management
+- **pyenv** (recommended): For Python version management
+
+## Environment Setup
+
+### Node.js Setup
+
+Using nvm (recommended):
+```bash
+# Install and use Node.js 20.x
+nvm install
+nvm use
+```
+
+Or manually:
+```bash
+# Install Node.js 20.x from nodejs.org
+node --version  # Should show v20.x.x
+```
+
+### Python Setup
+
+Using pyenv (recommended):
+```bash
+# Install and use Python 3.12
+pyenv install 3.12
+pyenv local 3.12
+```
+
+Or using the system Python (if 3.12+):
+```bash
+python3 --version  # Should show 3.12.x
+```
+
+### Virtual Environment Setup
+
+Create and activate the Python virtual environment:
+
+```bash
+# Create virtual environment with dev dependencies
+python scripts/setup_venv.py --dev
+
+# Activate the virtual environment
+# On macOS/Linux:
+source .venv/bin/activate
+# On Windows:
+.\.venv\Scripts\activate
+```
+
+Or manually:
+```bash
+# Create virtual environment
+python3 -m venv .venv
+
+# Activate it
+source .venv/bin/activate  # macOS/Linux
+# or
+.\.venv\Scripts\activate  # Windows
+
+# Install dependencies
+pip install -e ".[dev]"
+pip install -e "./packages/skillforge-core[dev]"
+```
 
 ## Quick Start
 
@@ -75,7 +138,15 @@ kiro-skillforge/
 git clone https://github.com/gibzb/kiro-skillforge.git
 cd kiro-skillforge
 
-# Install dependencies
+# Setup Node.js (using nvm)
+nvm install
+nvm use
+
+# Setup Python virtual environment
+python scripts/setup_venv.py --dev
+source .venv/bin/activate  # macOS/Linux
+
+# Install Node.js dependencies
 npm install
 
 # Build all packages

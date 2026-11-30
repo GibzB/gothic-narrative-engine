@@ -1,0 +1,57 @@
+# ============================================================================
+# CODEOWNERS - Kiro-SkillForge
+# ============================================================================
+# This file defines individuals or teams that are responsible for code in
+# specific parts of the repository. Pull requests automatically request review
+# from the owners of changed files.
+#
+# For more information, see:
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+# ============================================================================
+
+# Default owners for everything in the repository
+* @gibzb
+
+# ============================================================================
+# Core Package - Main pipeline and utilities
+# ============================================================================
+/packages/skillforge-core/ @gibzb
+/packages/skillforge-core/src/synthesis/ @gibzb
+/packages/skillforge-core/src/evaluation/ @gibzb
+/packages/skillforge-core/src/compiler/ @gibzb
+/packages/skillforge-core/src/gatekeeper/ @gibzb
+
+# ============================================================================
+# Applications
+# ============================================================================
+/apps/app1-enterprise-compliance/ @gibzb
+/apps/app2-spooky-game-engine/ @gibzb
+
+# ============================================================================
+# CI/CD and Automation - Require admin review for changes
+# ============================================================================
+/.github/workflows/ @gibzb
+/.github/ @gibzb
+
+# ============================================================================
+# Kiro Configuration - Security-sensitive hooks and settings
+# ============================================================================
+/.kiro/hooks/ @gibzb
+/.kiro/settings/ @gibzb
+/.kiro/steering/ @gibzb
+/.kiro/specs/ @gibzb
+
+# ============================================================================
+# Documentation
+# ============================================================================
+/docs/ @gibzb
+/README.md @gibzb
+/CONTRIBUTING.md @gibzb
+
+# ============================================================================
+# Configuration Files
+# ============================================================================
+/tsconfig.json @gibzb
+/package.json @gibzb
+/nx.json @gibzb
+/.gitignore @gibzb

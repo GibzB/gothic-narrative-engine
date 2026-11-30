@@ -1,0 +1,56 @@
+{
+  "name": "@kiro/skillforge-core",
+  "version": "0.1.0",
+  "description": "Core 4-phase pipeline engine for Kiro-SkillForge - Synthesis, PBT, Diagnostics, MCP Compilation",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./synthesis": {
+      "import": "./dist/synthesis/index.js",
+      "types": "./dist/synthesis/index.d.ts"
+    },
+    "./types": {
+      "import": "./dist/types/index.js",
+      "types": "./dist/types/index.d.ts"
+    },
+    "./base": {
+      "import": "./dist/base/index.js",
+      "types": "./dist/base/index.d.ts"
+    },
+    "./utils": {
+      "import": "./dist/utils/index.js",
+      "types": "./dist/utils/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-vm-modules ../../node_modules/uvu/bin.js dist \"(synthesis|evaluation|triage|validation|diagnostics|events|compiler|governance|gatekeeper|doctor)/.*\\\\.test\\\\.js$\"",
+    "lint": "eslint src --ext .ts"
+  },
+  "keywords": [
+    "kiro",
+    "skillforge",
+    "pbt",
+    "property-based-testing",
+    "mcp"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "fast-check": "^4.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "typescript": "^5.6.3",
+    "uvu": "^0.5.6"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "defaultBase": "main",
+  "release": {
+    "projects": ["packages/*", "apps/*"],
+    "version": {
+      "conventionalCommits": true
+    }
+  },
+  "namedInputs": {
+    "default": ["{projectRoot}/**/*", "sharedGlobals"],
+    "production": ["default", "!{projectRoot}/**/?(*.)test.{ts,tsx,js,jsx}", "!{projectRoot}/tests/**/*", "!{projectRoot}/.hypothesis/**/*"]
+  },
+  "sharedGlobals": ["{workspaceRoot}/tsconfig.json", "{workspaceRoot}/package.json"],
+  "targetDefaults": {
+    "build": {
+      "dependsOn": ["^build"],
+      "inputs": ["production", "^production"],
+      "outputs": ["{projectRoot}/dist"]
+    },
+    "test": {
+      "dependsOn": ["build"],
+      "inputs": ["default", "^production"]
+    },
+    "typecheck": {
+      "dependsOn": ["^build"],
+      "inputs": ["default", "^production"]
+    },
+    "lint": {
+      "inputs": ["default", "^production"]
+    },
+    "clean": {
+      "outputs": []
+    }
+  },
+  "useInferencePlugins": false,
+  "projects": {
+    "skillforge-core": {
+      "root": "packages/skillforge-core",
+      "tags": ["core", "library", "typescript", "python"]
+    },
+    "app1-enterprise-compliance": {
+      "root": "apps/app1-enterprise-compliance",
+      "tags": ["application", "cli", "typescript", "python", "compliance"]
+    },
+    "app2-spooky-game-engine": {
+      "root": "apps/app2-spooky-game-engine",
+      "tags": ["application", "web", "typescript", "react", "game"]
+    }
+  }
+}

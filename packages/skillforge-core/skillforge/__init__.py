@@ -18,6 +18,17 @@ __author__ = "Kiro-SkillForge Team"
 from skillforge.frontmatter import parse_frontmatter, FrontmatterResult
 from skillforge.triage import TriageRouter, TriageIntent
 from skillforge.validate import SkillValidator, ValidationResult
+from skillforge.spec_parser import (
+    SpecParser,
+    SpecParseResult,
+    SpecParseError,
+    SkillSpec,
+    SkillType,
+    GenerationType,
+    ASTNode,
+    parse_skill_spec,
+    parse_skill_spec_content,
+)
 from skillforge.evals import (
     PBTRunner,
     EvalResult,
@@ -128,6 +139,16 @@ __all__ = [
     # Validation
     "SkillValidator",
     "ValidationResult",
+    # Spec Parser
+    "SpecParser",
+    "SpecParseResult",
+    "SpecParseError",
+    "SkillSpec",
+    "SkillType",
+    "GenerationType",
+    "ASTNode",
+    "parse_skill_spec",
+    "parse_skill_spec_content",
     # Evaluation
     "PBTRunner",
     "EvalResult",

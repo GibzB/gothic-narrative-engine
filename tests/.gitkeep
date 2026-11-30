@@ -1,0 +1,2 @@
+# Integration and end-to-end tests for Kiro-SkillForge
+# Property-based tests are co-located with source files using .test.ts suffix

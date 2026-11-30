@@ -35,6 +35,30 @@ Before implementing a feature:
 3. Ensure all tests pass: `npm run test`
 4. Update documentation if needed
 5. Submit a pull request with a clear description
+6. Wait for required status checks to pass (lint, build, test)
+7. Get required approval from code owners
+
+### Branch Protection
+
+The `main` branch is protected with the following requirements:
+- All changes must go through pull requests
+- At least 1 approval from code owners required
+- All CI checks must pass before merging
+- No force pushes or deletions allowed
+
+See [docs/branch-protection.md](docs/branch-protection.md) for detailed configuration.
+
+## CI/CD Pipeline
+
+The repository uses GitHub Actions for continuous integration:
+
+- **Lint & Type Check**: Runs ESLint and TypeScript compiler
+- **Build**: Compiles TypeScript to JavaScript
+- **Test (Node.js)**: Runs Node.js/TypeScript unit tests
+- **Test (Python)**: Runs Python unit tests with pytest
+- **Property-Based Tests**: Runs Hypothesis and fast-check tests
+- **Security Scan**: Checks for vulnerabilities and secrets
+- **Ecosystem Doctor**: Validates environment setup
 
 ## Security
 
