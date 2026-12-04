@@ -22,26 +22,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - name: Setup Pages
+        uses: actions/configure-pages@v4
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
         with:
-          node-version: '20'
-
-      - name: Install pnpm
-        uses: pnpm/action-setup@v2
-        with:
-          version: 8
-
-      - name: Install dependencies
-        working-directory: apps/app2-spooky-game-engine
-        run: pnpm install
-
-      - name: Build application
-        working-directory: apps/app2-spooky-game-engine
-        run: pnpm build
+          path: apps/app2-spooky-game-engine/dist
 
       - name: Deploy to GitHub Pages
-        uses: peaceiris/actions-gh-pages@v3
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: apps/app2-spooky-game-engine/dist
+        id: deployment
+        uses: actions/deploy-pages@v4
