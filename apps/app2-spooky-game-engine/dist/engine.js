@@ -191,3 +191,4 @@ window.restartStory = restartStory;
 // Initialize game
 currentScene = DEMO_STORY.start;
 renderScene();
+
