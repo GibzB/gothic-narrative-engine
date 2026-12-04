@@ -2,6 +2,8 @@
 
 **Autonomous AI Skill Compiler & Gothic Narrative Engine**
 
+> Built for Kiroween 2026 Hackathon - Skeleton Crew Track
+
 ## Overview
 
 Kiro-SkillForge is an autonomous compilation pipeline that transforms natural language specifications into verifiable, production-ready skills through a rigorous 4-phase process:
@@ -11,79 +13,70 @@ Kiro-SkillForge is an autonomous compilation pipeline that transforms natural la
 3. **Diagnostics Phase** - Analyze test results and identify edge cases
 4. **MCP Compilation** - Package skills as Model Context Protocol tools
 
-The project includes two demonstration applications that showcase the pipeline's capabilities:
+---
 
-- **Enterprise Cloud Compliance Auditor** - Infrastructure-as-Code validation for AWS, Azure, and GCP
-- **Gothic Narrative Engine** - An interactive horror storytelling experience with procedural generation
-
-## Features
-
-### skillforge-core
-
-- Automated skill synthesis from natural language specifications
-- Property-based test generation with counterexample detection
-- Diagnostic analysis with actionable feedback
-- MCP (Model Context Protocol) compilation for seamless integration
+## Applications
 
 ### App 1: Enterprise Cloud Compliance Auditor
 
-- Multi-cloud IaC validation (AWS CloudFormation, Azure ARM, GCP Deployment Manager)
-- Security policy enforcement and compliance checking
-- Configurable rule sets and custom policy support
-- Detailed violation reports with remediation suggestions
+A multi-cloud Infrastructure-as-Code security scanner that validates AWS CloudFormation, Azure ARM templates, and GCP Deployment Manager configs against security best practices.
+
+**Features:**
+- Multi-cloud IaC validation (AWS, Azure, GCP)
+- Security policy enforcement (encryption, access controls, logging)
+- Detailed violation reports with severity levels
+- Configurable rule sets
+
+**Run locally:**
+```bash
+cd apps/app1-enterprise-compliance
+pip install -e .
+python3 -m app1_compliance scan samples/
+```
+
+**Sample output:**
+```
+🔒 Enterprise Cloud Compliance Auditor v1.0.0
+Scanning: samples/insecure_infra.tf
+
+Found 3 violations:
+CRITICAL: S3 bucket without encryption
+HIGH: Public S3 bucket ACL
+MEDIUM: Missing versioning on S3 bucket
+```
+
+---
 
 ### App 2: Gothic Narrative Engine
 
-- Interactive horror storytelling with branching narratives
-- Procedural content generation using AI
-- Atmospheric 3D visuals powered by Three.js
-- Real-time story adaptation based on user choices
+An interactive horror storytelling experience with procedural generation, atmospheric 3D visuals, and AI-driven narrative adaptation.
 
-## Quick Start
+**Features:**
+- Interactive branching narratives
+- Procedural horror story generation
+- Atmospheric 3D visuals (Three.js)
+- Real-time story adaptation
 
-### Prerequisites
+**Live Demo:** https://gibzb.github.io/gothic-narrative-engine/
 
-- Node.js 18+
-- Python 3.11+
-- pnpm
-
-### Running the Gothic Narrative Engine (Frontend)
-
+**Run locally:**
 ```bash
 cd apps/app2-spooky-game-engine
 pnpm install
 pnpm dev
 ```
 
-### Running the Backend API
-
-```bash
-cd apps/app2-spooky-game-engine/backend
-pip install -r requirements.txt
-uvicorn server:app --reload
-```
-
-### Running the Compliance Auditor
-
-```bash
-cd apps/app1-enterprise-compliance
-pip install -r requirements.txt
-python -m skillforge.compliance run --config config.yaml
-```
+---
 
 ## Tech Stack
 
 | Component | Technology |
 |-----------|------------|
-| Backend | Python, FastAPI |
-| Frontend | React, TypeScript |
-| 3D Graphics | Three.js |
-| Testing | pytest, Hypothesis |
+| Core Pipeline | Python, pytest, Hypothesis |
+| App 1 | Python CLI |
+| App 2 Frontend | React, TypeScript, Three.js |
+| App 2 Backend | FastAPI |
 | Build | Vite, pnpm |
-
-## Live Demo
-
-Experience the Gothic Narrative Engine: **https://gibzb.github.io/gothic-narrative-engine/**
 
 ## Project Structure
 
@@ -94,10 +87,38 @@ Kiro-Skill-Forge/
 │   └── app2-spooky-game-engine/       # Gothic Narrative Engine
 ├── packages/
 │   └── skillforge-core/               # Core compilation pipeline
-└── .github/
-    └── workflows/                     # CI/CD pipelines
+├── .kiro/
+│   ├── specs/                         # App specifications
+│   ├── steering/                      # Project guidelines
+│   └── hooks/                         # Automation hooks
+└── .github/workflows/                 # CI/CD pipelines
 ```
+
+## Development
+
+### Prerequisites
+
+- Node.js 18+
+- Python 3.11+
+- pnpm
+
+### Run Tests
+
+```bash
+# Core pipeline tests
+cd packages/skillforge-core
+pip install -e ".[dev]"
+pytest
+```
+
+## Deployment
+
+The Gothic Narrative Engine is automatically deployed to GitHub Pages on push to main branch.
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) for details.
+MIT License
+
+---
+
+*Built with Kiro AI for Kiroween 2026*
