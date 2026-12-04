@@ -1,0 +1,41 @@
+Metadata-Version: 2.4
+Name: gothic-narrative-engine
+Version: 0.1.0
+Summary: Spooky Gothic Narrative Engine - Interactive web application with branching horror stories
+Author: Kiro-SkillForge Team
+License: MIT
+Keywords: kiro,narrative,game-engine,gothic,horror
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi>=0.109.0
+Requires-Dist: uvicorn[standard]>=0.27.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: skillforge-core
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.23.0; extra == "dev"
+Requires-Dist: httpx>=0.26.0; extra == "dev"
+
+# Gothic Narrative Engine - Backend
+
+FastAPI backend for the Spooky Gothic Narrative Engine.
+
+## Running
+
+```bash
+pip install -e .
+uvicorn server:app --reload
+```
+
+## API Endpoints
+
+- `GET /` - API info
+- `GET /story/start` - Begin a new story
+- `POST /story/choose` - Make a choice and progress
+- `GET /story/scene/{scene_id}` - Get a specific scene
+- `GET /health` - Health check
+
+## Integration with skillforge-core
+
+Narrative skills are compiled using skillforge-core and validated
+with property-based testing to ensure story consistency.
